@@ -1,0 +1,3 @@
+Hola desde la nube.
+Este archivo lo descarga el ejemplo del capítulo 6 de «Del sensor a la nube».
+Si ves este texto en el monitor serie, la conexión LTE funciona.
